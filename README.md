@@ -34,7 +34,7 @@ Codex, Cursor, and other agents that read `SKILL.md` can use the [skills CLI](ht
 | Plugin | What it does | Skills |
 |---|---|---|
 | [skill-eval](https://github.com/robertmnyborg/skill-eval) | Runs a skill with and without, judges both arms, reports the pass-rate delta. A public skill scored 77% loaded vs 97% without it. | skill-eval, retro |
-| [analyst-rigor-skills](https://github.com/robertmnyborg/analyst-rigor-skills) | Stops an agent from fabricating causal claims, root causes, quotes, and personas | causal-claim, metric-diagnosis, trustworthy-insights, job-card |
+| [analyst-rigor-skills](https://github.com/robertmnyborg/analyst-rigor-skills) | Stops an agent from fabricating causal claims, root causes, quotes, personas, and strategies | causal-claim, metric-diagnosis, trustworthy-insights, job-card, strategy-check |
 | [everyday-agent-skills](https://github.com/robertmnyborg/everyday-agent-skills) | Writes steps someone else can follow, judges a tool before you adopt it, decodes a confusing message, reads Reddit and X read-only | procedure-writing-rules, tool-fit, explain-message, social-research |
 | [ux-evidence](https://github.com/robertmnyborg/ux-evidence) | Makes the agent name the user, the pain, and the kill metric before it writes UI code | ux-evidence |
 | [product-thinking](https://github.com/robertmnyborg/product-thinking) | Walks a non-engineer from an idea to a build-ready plan, one question at a time | product-thinking |
