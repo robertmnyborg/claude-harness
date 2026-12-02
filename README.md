@@ -28,6 +28,11 @@ Codex, Cursor, and other agents that read `SKILL.md` can use the [skills CLI](ht
 - Deterministic work runs as a script. The model handles judgment only.
 - Hooks and gates ship with tests you can run on your machine before you trust them.
 - I run [skill-eval](https://github.com/robertmnyborg/skill-eval) to decide what stays. A skill that scores worse loaded than unloaded gets cut.
+- Each skill's README says what you should see when it works, under "It's working if".
+
+[SCOPE.md](./SCOPE.md) holds the full bar and how issues are judged against it.
+
+Every skill here starts on its own when the task fits, and you can also type `/<skill-name>`. None is typed-only, because none of them spends money or acts outside the session until you ask it to.
 
 ## Install with the marketplace
 
