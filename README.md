@@ -2,10 +2,14 @@
 
 Claude Code skills, hooks, and session tools from [Robert Nyborg](https://github.com/robertmnyborg). This repo is the catalog: one marketplace that installs any of them.
 
+Install every skill at once:
+
 ```
 /plugin marketplace add robertmnyborg/claude-harness
-/plugin install skill-eval@claude-harness
+/plugin install all-skills@claude-harness
 ```
+
+`all-skills` installs the seven plugins in the table below. To take just one, install it by name instead, e.g. `/plugin install skill-eval@claude-harness`.
 
 Codex, Cursor, and other agents that read `SKILL.md` can use the [skills CLI](https://skills.sh) on any skill repo below: `npx skills add robertmnyborg/<repo>`.
 

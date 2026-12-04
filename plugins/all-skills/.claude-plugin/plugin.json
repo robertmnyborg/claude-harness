@@ -1,0 +1,17 @@
+{
+  "name": "all-skills",
+  "version": "1.0.0",
+  "description": "Every skill in this catalog in one install: skill-eval, analyst-rigor-skills, everyday-agent-skills, ux-evidence, product-thinking, self-review-evaluator, principal-reps",
+  "author": {
+    "name": "Robert Nyborg"
+  },
+  "dependencies": [
+    "skill-eval",
+    "analyst-rigor-skills",
+    "everyday-agent-skills",
+    "ux-evidence",
+    "product-thinking",
+    "self-review-evaluator",
+    "principal-reps"
+  ]
+}
