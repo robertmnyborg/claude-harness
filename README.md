@@ -46,7 +46,7 @@ Every skill here starts on its own when the task fits, and you can also type `/<
 | [analyst-rigor-skills](https://github.com/robertmnyborg/analyst-rigor-skills) | Stops an agent from fabricating causal claims, root causes, quotes, personas, and strategies | causal-claim, metric-diagnosis, trustworthy-insights, job-card, strategy-check |
 | [everyday-agent-skills](https://github.com/robertmnyborg/everyday-agent-skills) | Writes steps someone else can follow, judges a tool before you adopt it, decodes a confusing message, reads Reddit and X read-only | procedure-writing-rules, tool-fit, explain-message, social-research |
 | [ux-evidence](https://github.com/robertmnyborg/ux-evidence) | Makes the agent name the user, the pain, and the kill metric before it writes UI code | ux-evidence |
-| [product-thinking](https://github.com/robertmnyborg/product-thinking) | Walks a non-engineer from an idea to a build-ready plan, one question at a time | product-thinking |
+| [product-thinking](https://github.com/robertmnyborg/product-thinking) | Walks a non-engineer from an idea to a build-ready plan, one question at a time; designs and judges AI feature evals; drafts cold outreach | product-thinking, eval-design, ai-launch-review, cold-outreach |
 | [self-review-evaluator](https://github.com/robertmnyborg/self-review-evaluator) | Rates a self-review against your leveling framework and plans the gap to the next level | self-review-evaluator |
 | [principal-reps](https://github.com/robertmnyborg/principal-reps) | Timed interview reps that train the Principal-level PM answer pattern | principal-reps |
 
