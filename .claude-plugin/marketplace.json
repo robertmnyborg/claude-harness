@@ -41,7 +41,7 @@
     },
     {
       "name": "everyday-agent-skills",
-      "description": "Write steps someone else can follow, judge a tool before adopting it, decode a confusing message, read Reddit and X read-only",
+      "description": "Write steps someone else can follow, judge a tool before adopting it and check an add-on's files for injection, decode a confusing message, read Reddit and X read-only",
       "source": {
         "source": "github",
         "repo": "robertmnyborg/everyday-agent-skills"
@@ -56,7 +56,7 @@
     },
     {
       "name": "ux-evidence",
-      "description": "Ground UI and UX work in evidence before the agent writes UI code",
+      "description": "Ground UI and UX work in evidence before the agent writes UI code, then check the build on screenshots",
       "source": {
         "source": "github",
         "repo": "robertmnyborg/ux-evidence"
